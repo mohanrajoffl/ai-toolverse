@@ -1,0 +1,6 @@
+{
+  "name": "AI TOOLVERSE",
+  "description": "Discover. Learn. Build. Master AI. Educational platform for discovering AI tools, step-by-step learning guides, prompt engineering, learning paths, and AI Mentor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
